@@ -1,0 +1,127 @@
+{
+  "heading": "Reading Passage Comprehension",
+  "topics": [
+    {
+      "heading": "Reading Passage Comprehension",
+      "questions":[
+  {
+    "questionNo": 1,
+    "question": "Horses are ________.",
+    "options": ["reptiles", "mammals", "amphibians", "birds"],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "In the sentence 'Horses can live up to 20 or 25 years,' which word is a noun?",
+    "options": ["Can", "Live", "Up", "Years"],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": "Horses have long legs and big eyes that can see ________.",
+    "options": ["only in front of them", "almost all the way around them", "only behind them", "only to the sides"],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "What is a young female horse called?",
+    "options": ["foal", "colt", "filly", "pony"],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "Which adjective is used to describe horses in the first sentence of the passage?",
+    "options": ["Different", "Beautiful", "Quick", "Strong"],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "A pony is ________.",
+    "options": ["a young horse", "a type of horse that does not grow very large", "a baby horse", "a male horse"],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Horses can live up to ________ years.",
+    "options": ["5-10", "10-15", "15-20", "20-25"],
+    "answer": 3
+  },
+  {
+    "questionNo": 8,
+    "question": "Horses generally sleep ________.",
+    "options": ["lying down", "standing up", "sitting", "in a stable"],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "What is the main theme of this passage?",
+    "options": ["Horse racing techniques", "General information about horses and their characteristics", "The history of horse domestication", "How to care for a pet horse?"],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "What is the opposite of 'calm' as used in the passage?",
+    "options": ["agitated", "peaceful", "serene", "tranquil"],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "Horses are ________ animals.",
+    "options": ["cold-blooded", "warm-blooded", "neither cold-blooded nor warm-blooded", "sometimes cold-blooded, sometimes warm-blooded"],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "The word 'predator' in the passage refers to:",
+    "options": ["a friend of horses", "an animal that horses hunt", "an animal that hunts horses", "a type of horse"],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": "What is the central idea regarding horses' relationship with humans?",
+    "options": ["Horses are dangerous and should be avoided.", "Horses are purely work animals.", "Horses serve various roles, from work animals to companions and therapy animals."],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "A horse's eyes are ________.",
+    "options": ["small", "big", "medium-sized", "tiny"],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "In the phrase 'small, frequent feedings,' which word is an adjective?",
+    "options": ["Small", "Frequent", "Feedings", "Both a and b"],
+    "answer": 3
+  },
+  {
+    "questionNo": 17,
+    "question": "What is the opposite of 'wild' as used in the passage?",
+    "options": ["tame", "free", "untamed", "fierce"],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "The word 'trimmed' in the passage is closest in meaning to:",
+    "options": ["cut", "painted", "cleaned", "filed"],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "The phrase 'tend their fields' in the passage means:",
+    "options": ["to ignore the fields", "to sell the fields", "to take care of the fields", "to destroy the fields"],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "The word 'plough' in the passage refers to:",
+    "options": ["a type of horse", "a tool used for farming", "a type of carriage", "a kind of horseshoe"],
+    "answer": 1
+  }
+]
+
+
+
+    }
+  ]
+}
